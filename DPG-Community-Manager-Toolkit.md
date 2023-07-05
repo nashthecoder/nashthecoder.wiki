@@ -10,7 +10,7 @@ On the home page of the toolkit, you will find the following sections:
 
 3. Key Modules: A list of key modules that form the core of the toolkit. Each module focuses on a specific aspect of community management and provides in-depth guidance, tips, and strategies. Examples of key modules include "Community Building Strategies," "Effective Communication and Engagement," "Governance and Decision-Making," and "Contributor Onboarding and Retention."
 
-4. Resource Library: A comprehensive library of resources curated to support community managers. This section includes downloadable templates, sample documents, case studies, and other practical tools that can be customized and utilized in managing open source developer communities effectively.
+4. Resource Library: A comprehensive library of resources curated to support community managers. This section includes downloadable templates, sample documents, case studies, and other practical tools that can be customised and utilised in managing open source developer communities effectively.
 
 5. Community Showcase: A showcase of successful digital public goods created by open source developer communities. This section highlights exemplary projects and initiatives that have made a positive impact, serving as inspiration for community managers and contributors alike.
 
@@ -20,6 +20,4 @@ On the home page of the toolkit, you will find the following sections:
 
 8. Events and Webinars: A calendar of upcoming events, webinars, and workshops related to open source community management. This section provides community managers with opportunities to expand their knowledge, learn from industry experts, and engage in professional development.
 
-9. About Us: An overview of the organization or entities behind the creation and maintenance of the toolkit. This section provides information about the toolkit's origin, its contributors, and any supporting partners or organizations involved in its development.
-
-The Digital Public Good Open Source Developer Community Manager Toolkit is designed to empower community managers with the knowledge, skills, and resources necessary to foster vibrant and inclusive open source developer communities. Start exploring the toolkit today and unlock the potential of your community!
+9. About Us: An overview of the organization or entities behind the creation and maintenance of the toolkit. This section provides information about the toolkit's origin, its contributors, and any supporting partners or organisations involved in its development.
